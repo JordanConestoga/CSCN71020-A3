@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\RockPaperScissorsTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RockPaperScissorsTest\\RockPaperScissorsTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\pch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RockPaperScissorsTest\\pch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissors\\function.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RockPaperScissors\\function.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\etunn\\source\\repos\\Assignment3\\A3Test\\TestA3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\RockPaperScissorsTest.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RockPaperScissorsTest\\RockPaperScissorsTest.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\function.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RockPaperScissorsTest\\function.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RockPaperScissorsTest.cpp",
+              "DocumentMoniker": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\RockPaperScissorsTest.cpp",
+              "RelativeDocumentMoniker": "RockPaperScissorsTest\\RockPaperScissorsTest.cpp",
+              "ToolTip": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\RockPaperScissorsTest.cpp*",
+              "RelativeToolTip": "RockPaperScissorsTest\\RockPaperScissorsTest.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T19:06:50.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "pch.cpp",
+              "DocumentMoniker": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\pch.cpp",
+              "RelativeDocumentMoniker": "RockPaperScissorsTest\\pch.cpp",
+              "ToolTip": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\pch.cpp",
+              "RelativeToolTip": "RockPaperScissorsTest\\pch.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T19:06:27.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RockPaperScissorsTest.vcxproj",
+              "DocumentMoniker": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\RockPaperScissorsTest.vcxproj",
+              "RelativeDocumentMoniker": "RockPaperScissorsTest\\RockPaperScissorsTest.vcxproj",
+              "ToolTip": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\RockPaperScissorsTest.vcxproj",
+              "RelativeToolTip": "RockPaperScissorsTest\\RockPaperScissorsTest.vcxproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000698|",
+              "WhenOpened": "2025-11-13T19:06:24.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestA3.cpp",
+              "DocumentMoniker": "C:\\Users\\etunn\\source\\repos\\Assignment3\\A3Test\\TestA3.cpp",
+              "RelativeDocumentMoniker": "..\\Assignment3\\A3Test\\TestA3.cpp",
+              "ToolTip": "C:\\Users\\etunn\\source\\repos\\Assignment3\\A3Test\\TestA3.cpp",
+              "RelativeToolTip": "..\\Assignment3\\A3Test\\TestA3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T18:54:38.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "function.c",
+              "DocumentMoniker": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\function.c",
+              "RelativeDocumentMoniker": "RockPaperScissorsTest\\function.c",
+              "ToolTip": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissorsTest\\function.c",
+              "RelativeToolTip": "RockPaperScissorsTest\\function.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-13T18:27:40.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "function.c",
+              "DocumentMoniker": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissors\\function.c",
+              "RelativeDocumentMoniker": "RockPaperScissors\\function.c",
+              "ToolTip": "C:\\Users\\etunn\\source\\repos\\CSCN71020-A3\\RockPaperScissors\\function.c",
+              "RelativeToolTip": "RockPaperScissors\\function.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-13T18:15:05.42Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
